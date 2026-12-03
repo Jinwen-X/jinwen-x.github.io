@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="172" viewBox="0 0 360 172" role="img" aria-labelledby="title desc">
+  <title id="title">Graph-localized conformal prediction</title>
+  <desc id="desc">A query on a graph receives a calibrated prediction set. After its label arrives, the coverage error updates the global threshold and a graph-local correction for future queries.</desc>
+  <style>
+    :root { --ink: #503e80; --accent: #7257a1; --mid: #b4a1d0; --pale: #ede7f5; }
+    text { font-family: "Arial", sans-serif; text-anchor: middle; fill: var(--ink); }
+    .label { font-size: 15px; font-weight: 600; }
+    .note { font-size: 12.5px; }
+    .token { font-size: 14px; font-weight: 600; }
+    .math { font: italic 18px Georgia, serif; }
+  </style>
+  <defs><marker id="arrow" viewBox="0 0 6 8" refX="5" refY="4" markerWidth="5" markerHeight="6" orient="auto"><path d="m1 1 3.6 3L1 7" fill="none" stroke="#7257a1" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <path fill="#faf8fc" d="M0 0h360v172H0z"/>
+  <g fill="#fff" stroke="#b4a1d0" stroke-width="1">
+    <rect x="10" y="18" width="96" height="66" rx="10"/>
+    <rect x="132" y="18" width="96" height="66" rx="10"/>
+    <rect x="254" y="18" width="96" height="66" rx="10"/>
+  </g>
+  <g fill="none" stroke="#7257a1" stroke-width="1.7" stroke-linecap="round" marker-end="url(#arrow)">
+    <path d="M111 51h15"/><path d="M233 51h15"/>
+  </g>
+  <g transform="translate(58 52)">
+    <g fill="none" stroke="var(--mid)" stroke-width="2"><path d="M-28-14 -8-6 14-20 26 0 4 16 -8-6 -27 13 -28-14 M-8-6 26 0 M-27 13 4 16"/></g>
+    <g fill="white" stroke="var(--accent)" stroke-width="1.6"><circle cx="-28" cy="-14" r="4"/><circle cx="14" cy="-20" r="4"/><circle cx="26" cy="0" r="4"/><circle cx="4" cy="16" r="4"/><circle cx="-27" cy="13" r="4"/></g>
+    <circle cx="-8" cy="-6" r="10" fill="var(--pale)" stroke="var(--mid)"/><circle cx="-8" cy="-6" r="5" fill="var(--accent)"/>
+  </g>
+  <g transform="translate(180 51)">
+    <path d="M-27-15h-3q-6 0-6 6v4q0 5-5 5 5 0 5 5v4q0 6 6 6h3 M27-15h3q6 0 6 6v4q0 5 5 5-5 0-5 5v4q0 6-6 6h-3" fill="none" stroke="var(--accent)" stroke-width="1.8"/>
+    <g fill="var(--pale)" stroke="var(--mid)"><rect x="-23" y="-12" width="20" height="24" rx="5"/><rect x="3" y="-12" width="20" height="24" rx="5"/></g>
+    <g class="token"><text x="-13" y="5">A</text><text x="13" y="5">C</text></g>
+  </g>
+  <g transform="translate(302 52)" stroke-linecap="round">
+    <path d="M-28-12H28 M-28 12H28" stroke="var(--mid)" stroke-width="3"/>
+    <path d="M-28-12H-7 M-28 12H13" stroke="var(--accent)" stroke-width="3"/>
+    <g fill="white" stroke="var(--ink)" stroke-width="2"><circle cx="-7" cy="-12" r="5"/><circle cx="13" cy="12" r="5"/></g>
+  </g>
+  <g class="label">
+    <text x="58" y="103">New graph<tspan x="58" dy="17">query</tspan></text>
+    <text x="180" y="103">Form a<tspan x="180" dy="17">prediction set</tspan></text>
+    <text x="302" y="103">Observe label<tspan x="302" dy="17">&amp; recalibrate</tspan></text>
+  </g>
+  <path d="M302 129v11q0 6-6 6H64q-6 0-6-6v-10" fill="none" stroke="#7257a1" stroke-opacity=".84" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <text x="180" y="163" class="note">Update thresholds for future queries</text>
+</svg>
